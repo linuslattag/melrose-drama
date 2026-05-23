@@ -12,17 +12,75 @@
 
   <main id="main">
 
-    <!-- Hero -->
-    <section class="hero-dark">
-      <div class="container" style="text-align: center;">
-        <img src="images/melrosedramalogo.jpeg" alt="Melrose Drama logo" class="hero-logo">
-        <h1 class="hero-title">Welcome to Melrose Drama</h1>
-        <p class="hero-subtitle">You belong here. No experience required, no audition needed to get started. Whether you want to act, build sets, run lights, or just see what theater is about — there is a place for you.</p>
+    <!-- Hero — split layout -->
+    <section class="hero-home">
+      <div class="container">
+        <div class="hero-home-inner">
+          <div class="hero-home-content">
+            <img src="images/melrosedramalogo.jpeg" alt="Melrose Drama logo" class="hero-logo-small">
+            <h1 class="hero-title">Welcome to Melrose Drama</h1>
+            <p class="hero-subtitle">You belong here. No experience required, no audition needed to get started. Whether you want to act, build sets, run lights, or just see what theater is about — there is a place for you.</p>
+            <div class="hero-buttons">
+              <a href="seasons.html" class="btn btn-primary">See this year's shows</a>
+              <a href="faq.html" class="btn btn-light">Common questions</a>
+            </div>
+          </div>
+          <div class="hero-home-visual">
+            <img src="images/collage-banner.jpeg" alt="Collage of Melrose Drama productions and backstage work">
+            <img src="images/metamorphosis1.jpg" alt="Scene from Metamorphosis">
+            <img src="images/metg-winners.jpg" alt="Melrose Drama students with METG awards">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why this site exists -->
+    <section class="purpose-section">
+      <div class="container">
+        <p class="purpose-text">Starting theater can feel confusing when everyone else already seems to know what they are doing. This site exists to make things easier to understand before you jump in.</p>
+      </div>
+    </section>
+
+    <!-- First time here? -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">First Time Here?</h2>
+        <p class="section-intro">If you are new or just curious, these are good places to start.</p>
+        <div class="first-time-grid">
+          <a href="seasons.html" class="first-time-card">
+            <div class="first-time-icon">&#127917;</div>
+            <div>
+              <div class="first-time-label">How productions work</div>
+              <div class="first-time-desc">What happens from auditions to opening night</div>
+            </div>
+          </a>
+          <a href="crew.html" class="first-time-card">
+            <div class="first-time-icon">&#128295;</div>
+            <div>
+              <div class="first-time-label">Explore crew</div>
+              <div class="first-time-desc">All the ways to be involved without acting</div>
+            </div>
+          </a>
+          <a href="vocabulary.html" class="first-time-card">
+            <div class="first-time-icon">&#128218;</div>
+            <div>
+              <div class="first-time-label">Theater vocabulary</div>
+              <div class="first-time-desc">Terms you will hear at rehearsals, explained simply</div>
+            </div>
+          </a>
+          <a href="faq.html" class="first-time-card">
+            <div class="first-time-icon">&#10067;</div>
+            <div>
+              <div class="first-time-label">Read the FAQ</div>
+              <div class="first-time-desc">Honest answers to common beginner questions</div>
+            </div>
+          </a>
+        </div>
       </div>
     </section>
 
     <!-- Welcome Video -->
-    <section class="section">
+    <section class="section section-alt">
       <div class="container">
         <h2 class="section-title">A Message for You</h2>
         <div class="video-wrapper">
@@ -38,62 +96,31 @@
     </section>
 
     <!-- What is Melrose Drama -->
-    <section class="section section-alt">
+    <section class="section">
       <div class="container">
         <h2 class="section-title">What We Do</h2>
-        <p class="section-intro">Melrose Drama puts on multiple productions each year — plays, musicals, competition pieces, and student-directed shows. It takes a lot of people to make a show happen, and most of them are not on stage.</p>
+        <p class="section-intro">Melrose Drama puts on several shows each year — plays, musicals, competition pieces, and student-directed productions. It takes a lot of people to make a show happen, and most of them are not on stage.</p>
         <div class="card-grid" style="max-width: 720px; margin: 0 auto;">
           <div class="card">
             <h3 class="card-title">Acting</h3>
-            <p class="card-body">Auditions are open to everyone. You do not need experience. Auditions can feel nerve-wracking, but the process is straightforward and explained ahead of time.</p>
+            <p class="card-body">Auditions are open to everyone. You do not need experience — a lot of people in the program started without any. Auditions can feel nerve-wracking, but the process is explained ahead of time so you know exactly what to expect.</p>
           </div>
           <div class="card">
             <h3 class="card-title">Crew</h3>
-            <p class="card-body">Lights, sound, sets, costumes, makeup, props, stage management — crew makes the show happen. No audition needed. You sign up and start learning.</p>
+            <p class="card-body">Lights, sound, sets, costumes, makeup, props, stage management — crew is what makes the show actually happen. No audition needed. You just sign up and start learning.</p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- Photos -->
-    <section class="section">
-      <div class="container">
-        <h2 class="section-title">From Our Stage</h2>
-        <img src="images/collage-banner.jpeg" alt="Collage of Melrose Drama productions and backstage work" class="banner-img" style="margin-bottom: var(--space-md);">
-        <div class="photo-grid photo-grid--three">
-          <img src="images/metamorphosis1.jpg" alt="Scene from Metamorphosis production">
-          <img src="images/metamorphosis3.jpg" alt="Scene from Metamorphosis production">
-          <img src="images/metg-winners.jpg" alt="Melrose Drama students with METG awards">
-        </div>
-      </div>
-    </section>
-
-    <!-- Quick Links -->
     <section class="section section-alt">
       <div class="container">
-        <h2 class="section-title">Where to Start</h2>
-        <p class="section-intro">New here? These pages will help you understand how everything works.</p>
-        <div class="card-grid">
-          <a href="seasons.html" class="card">
-            <span class="card-label">Learn</span>
-            <h3 class="card-title">Our Season</h3>
-            <p class="card-body">See what shows we're doing this year and what each type of production involves.</p>
-          </a>
-          <a href="crew.html" class="card">
-            <span class="card-label">Explore</span>
-            <h3 class="card-title">Crew &amp; Backstage</h3>
-            <p class="card-body">Discover the many ways to be part of a show without being on stage.</p>
-          </a>
-          <a href="faq.html" class="card">
-            <span class="card-label">Questions</span>
-            <h3 class="card-title">FAQ</h3>
-            <p class="card-body">Answers to the things most beginners wonder about — auditions, rehearsals, time commitment.</p>
-          </a>
-          <a href="vocabulary.html" class="card">
-            <span class="card-label">Reference</span>
-            <h3 class="card-title">Learn the Basics</h3>
-            <p class="card-body">Quick definitions for theater terms you will hear during rehearsals and shows.</p>
-          </a>
+        <h2 class="section-title">From Our Stage</h2>
+        <div class="photo-grid photo-grid--three">
+          <img src="images/metamorphosis3.jpg" alt="Scene from Metamorphosis production">
+          <img src="images/metamorphosis5.jpg" alt="Scene from Metamorphosis production">
+          <img src="images/metamorphosis6.jpg" alt="Scene from Metamorphosis production">
         </div>
       </div>
     </section>

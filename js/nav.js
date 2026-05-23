@@ -24,8 +24,11 @@
       '<nav class="nav" aria-label="Main navigation">' +
         '<div class="nav-inner">' +
           '<a href="index.html" class="nav-logo">' +
-            '<img src="images/melroselogo.jpeg" alt="Melrose Drama" width="36" height="36">' +
-            'Melrose Drama' +
+            '<img src="images/melroselogo.jpeg" alt="Melrose Drama" width="32" height="32">' +
+            '<span>' +
+              'Melrose Drama' +
+              '<span class="nav-subtitle">Melrose High School</span>' +
+            '</span>' +
           '</a>' +
           '<button class="nav-hamburger" aria-label="Toggle menu" aria-expanded="false">' +
             '<span></span><span></span><span></span>' +
